@@ -33,7 +33,7 @@
     "keywords": "カレンダー, 祝日 カレンダー, 祝日 カレンダー アプリ, 地震速報 パソコン, 緊急地震速報 PC 通知, Windows 11 カレンダー 祝日表示, Windows カレンダー 祝日表示, Windows 11 カレンダーアプリ, パソコン カレンダー 祝日表示, Windows 11 祝日カレンダー, タスクバー時計 カレンダー, 純正カレンダー 置き換え, Windows カレンダー 代替アプリ, 日本の祝日 カレンダー アプリ",
     "applicationCategory": "ProductivityApplication",
     "operatingSystem": "Windows 11, Windows 10",
-    "softwareVersion": "v1.6.2",
+    "softwareVersion": "v1.6.3",
     "inLanguage": "ja-JP",
     "isAccessibleForFree": true,
     "url": "https://regainlife.github.io/RegainLifeApps/calendarjp/",
@@ -46,7 +46,7 @@
       "https://regainlife.github.io/RegainLifeApps/calendarjp/screenshots/earthquake-map.png?v=20261111-1",
       "https://regainlife.github.io/RegainLifeApps/calendarjp/screenshots/weather-map.png?v=20261111-1"
     ],
-    "downloadUrl": "https://github.com/RegainLife/RegainLifeApps/releases/download/calendarjp-v1.6.2/CalendarJPSetup.exe",
+    "downloadUrl": "https://github.com/RegainLife/RegainLifeApps/releases/download/calendarjp-v1.6.3/CalendarJPSetup.exe",
     "releaseNotes": "https://regainlife.github.io/RegainLifeApps/calendarjp/history.html",
     "dateModified": "2026-11-20",
     "description": "Windows のカレンダーで祝日表示ができる無料の祝日カレンダーアプリ CalendarJP。Windows 11 のパソコンで右下の時計をクリックすると、日本の祝日つきのカレンダーが開きます。パソコンに常駐して、緊急地震速報もアラート音とポップアップで通知します。",
@@ -519,7 +519,7 @@
           <span class="sub-line">v1.6.0 から<strong>地震速報</strong>と<strong>週間天気・警報・注意報</strong>を統合しました。</span>
           <span class="sub-line">パソコンに常駐して、緊急地震速報をアラート音・ポップアップ・音声で通知します。</span>
         </p>
-        <p class="sub-note">※ .NET 9 ランタイムが必要です、見つからない場合は「.NET のインストールが必要です」と表示されるのでインストールしてください。</p>
+        <p class="sub-note">※ .NET 10 ランタイムが入っていない場合は、インストール時に自動でダウンロードして入れます（約70MB）。</p>
         <p class="support-note">
           <button id="smartscreen-help-btn" class="support-link" type="button">※ インストール時にSmartScreen警告が出る場合</button>
         </p>
@@ -585,7 +585,7 @@
             <dt>祝日のほかに何が表示されますか？</dt>
             <dd>天気と気温、Google カレンダーの予定（iCal URL）を同じ画面に表示できます。v1.6.0 からは地震速報と週間天気・警報・注意報にも対応しています。</dd>
             <dt>動作に必要なものは？</dt>
-            <dd>Windows 11（64ビット）と .NET 9 ランタイムです。Windows 10 でも動作しますが、時計クリックの検出範囲が異なる場合があります。</dd>
+            <dd>Windows 11（64ビット）です。必要な .NET 10 ランタイムは、入っていなければインストール時に自動で入ります。Windows 10 でも動作しますが、時計クリックの検出範囲が異なる場合があります。</dd>
           </dl>
         </div>
       </div>
@@ -711,7 +711,7 @@
           '新しいバージョンを検出すると、同梱の RegUpd が setup exe を取得してサイレント更新',
           'Windows の「インストールされているアプリ」からアンインストール可能',
           '「終了」でフックが解除され、純正の Windows カレンダーに戻る',
-          '動作要件: Windows 11 x64、.NET 9 ランタイム（Windows 10 でも動作しますが、時計クリックの検出範囲が異なる場合があります）',
+          '動作要件: Windows 11 x64（.NET 10 ランタイムは、無ければインストーラーが自動で入れる。Windows 10 でも動作しますが、時計クリックの検出範囲が異なる場合があります）',
           '祝日データはバックグラウンドで外部 API から取得しキャッシュ'
         ]
       }

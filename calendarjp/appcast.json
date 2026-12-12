@@ -1,7 +1,7 @@
 {
   "channel": "stable",
-  "version": "1.6.2",
-  "url": "https://github.com/RegainLife/RegainLifeApps/releases/download/calendarjp-v1.6.2/CalendarJPSetup.exe",
-  "sha256": "099df8c4de255b118981df442dc37f97a3f8a6a2e38edc80e3fc88063115bddd",
-  "notes_url": "https://regainlife.github.io/RegainLifeApps/calendarjp/history.html?v=1.6.2#v1.6.2"
+  "version": "1.6.3",
+  "url": "https://github.com/RegainLife/RegainLifeApps/releases/download/calendarjp-v1.6.3/CalendarJPSetup.exe",
+  "sha256": "32048cb42373fa264890c83bba71878fc367ddd0dc51a2976289c52f5c52a537",
+  "notes_url": "https://regainlife.github.io/RegainLifeApps/calendarjp/history.html?v=1.6.3#v1.6.3"
 }
